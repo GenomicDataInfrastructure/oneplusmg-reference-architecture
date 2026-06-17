@@ -17,4 +17,4 @@ This section details the dynamic behavior and specific scenarios involved in the
 
 ## Overview
 
-![Access Preparation SIPOC](./assets/access_preparation_sipoc.drawio.png
+![Access Preparation SIPOC](./assets/access_preparation_sipoc.drawio.png)
