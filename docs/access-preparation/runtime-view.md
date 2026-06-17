@@ -9,4 +9,10 @@ description: Behavior of building blocks as scenarios, covering important use ca
 
 # Runtime View
 
-To be added soon.
+This section details the dynamic behavior and specific scenarios involved in the Access Preparation process. It outlines the operational steps required to prepare data for use and grant access to data users.
+
+<TOCInline toc={toc} />
+
+## Overview
+
+![Access Preparation SIPOC](./assets/access_preparation_sipoc.drawio.png
