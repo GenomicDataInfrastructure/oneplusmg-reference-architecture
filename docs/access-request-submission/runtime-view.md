@@ -19,30 +19,30 @@ This section details the dynamic behavior and scenarios involved in the Access R
 
 ![SIPOC Analysis](./assets/access_request_submission_sipoc.drawio.png)
 
-## Create Data Access Application
+## Create data access application
 
-A user initiates the access request by selecting the desired datasets and creating a draft data access application. This draft serves as the foundational document where all requirements, research goals, and required data variables will be detailed.
+Once the desired datasets are identified, the main applicant initiates a new data access application. The system creates a draft application and associates the selected datasets with it. This step establishes the foundation of the application that will be progressively completed through subsequent collaboration and data entry steps.
 
-## Invite collaborator from the same organisation (optional)
+## Invite collaborators from the same organisation (optional)
 
-If the research project involves multiple individuals from the same organisation, the primary user can invite them as collaborators. These collaborators can then contribute to filling out and reviewing the data access application.
+The main applicant may invite other individuals from their own organisation to contribute to the access application. These collaborators can view and edit the draft application, providing additional research details, methodological information, or compliance documentation required for the application to be complete.
 
-## Invite collaborator from the different organisation (optional)
+## Invite collaborators from different organisations (optional)
 
-For cross-organisational research projects, the primary user has the option to invite external collaborators. This facilitates joint research efforts by allowing members from different vetted organisations to collaborate on a single data access application.
+In cases of multi-institutional research projects, the main applicant can invite collaborators from different organisations to participate in the access application. These collaborators can access the shared draft application and contribute their organisational details, roles, and relevant information to support the application submission.
 
 ## Fill application
 
-The user, along with any invited collaborators, provides the necessary details within the application form. This includes specifying the research purpose, methodology, requested datasets, and ensuring all ethical and legal requirements are addressed.
+The main applicant and any invited collaborators complete the structured application form with all necessary information. This includes research purpose, intended data use, investigator qualifications, data security measures, compliance certifications, and other details required by the network. The application evolves through multiple updates as collaborators contribute their sections.
 
 ## Start application submission
 
-Once the application is fully completed, the user initiates the submission process. This action typically forwards the finalized draft to the user organisation's signing official for formal approval before it reaches the data access committee.
+Once the application is fully completed and all required information is provided, the main applicant initiates the formal submission process. This action transitions the application from draft status to pending submission, triggering the workflow for signing official confirmation and downstream processing.
 
 ## Confirm submission by the signing official
 
-The designated signing official from the user organisation reviews the application. By confirming the submission, the official provides organizational endorsement, verifying that the request aligns with the organisation's policies and the terms of service.
+A designated signing official from the user organisation reviews the completed application to verify its accuracy and confirm that the applicant is authorized to submit the request on behalf of their organisation. The signing official provides formal confirmation through a secure authentication mechanism before the application can be officially submitted to Central Coordination.
 
 ## Inform about initial cost estimates
 
-Upon receiving the submitted application, the 1+MG DAC reviews the request and provides the user with an initial estimate of the costs associated with data provisioning, processing, or egress, allowing the user to secure necessary funding or approvals.
+After the signing official confirms the submission, the system calculates and communicates initial cost estimates for the access request to Central Coordination. These preliminary estimates are based on the selected datasets, project scope, and complexity, informing the coordination point about anticipated resource requirements for processing the access request through subsequent review stages.
